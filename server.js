@@ -10,7 +10,6 @@ const PORT = process.env.PORT || 3000;
 const JWT_SECRET =
   process.env.JWT_SECRET || 'cambia_este_secreto_en_produccion';
 
-// Usuario de ejemplo para pruebas (hash generado de "123456")
 const DEMO_USER = {
   id: 1,
   email: process.env.DEMO_EMAIL || 'admin@ejemplo.com',
